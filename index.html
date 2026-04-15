@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>联想集团 00992 深度分析 — 巴菲特神谕分析师</title>
+<meta name="description" content="融合巴菲特投资哲学与现代多维分析框架的联想集团（HKEX: 00992）深度分析报告">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #F2EDE8; --bg-alt: #EBE4DD; --surface: #FFFFFF; --surface-hover: #F9F6F3;
+  --border: #D8CFCA; --border-accent: #C4A882; --text: #4A433E; --text-secondary: #7A726B;
+  --text-dim: #A09890; --heading: #3A3330;
+  --morandi-rose: #C9A9A0; --morandi-sage: #A3B0A0; --morandi-sand: #C4A882;
+  --morandi-blue: #9EB0BC; --morandi-mauve: #B0A0B0; --morandi-clay: #BEA898;
+  --morandi-olive: #A0A890; --morandi-stone: #B0AAA0;
+  --accent: #8B7355; --accent-light: rgba(139,115,85,0.08); --accent-border: rgba(139,115,85,0.2);
+  --green: #7A9E7E; --green-bg: rgba(122,158,126,0.1); --red: #BF7B6E; --red-bg: rgba(191,123,110,0.1);
+  --yellow: #C4A060; --yellow-bg: rgba(196,160,96,0.1); --blue: #7E9BB0; --blue-bg: rgba(126,155,176,0.1);
+  --table-header-bg: #EDE7E1; --table-stripe: rgba(0,0,0,0.02); --table-hover: rgba(139,115,85,0.06);
+  --shadow-sm: 0 1px 3px rgba(74,67,62,0.06); --shadow-md: 0 4px 12px rgba(74,67,62,0.08);
+  --shadow-lg: 0 8px 32px rgba(74,67,62,0.1);
+  --badge-buy-bg: rgba(122,158,126,0.15); --badge-buy-text: #5A7E5E;
+  --badge-sell-bg: rgba(191,123,110,0.15); --badge-sell-text: #9E5A4E;
+  --badge-hold-bg: rgba(196,160,96,0.15); --badge-hold-text: #8E7030;
+  --radius: 12px; --radius-sm: 8px; --radius-lg: 16px;
+  --content-width: 900px; --sidebar-width: 260px;
+}
+[data-theme="dark"] {
+  --bg: #262320; --bg-alt: #2E2A27; --surface: #33302D; --surface-hover: #3B3734;
+  --border: #4A4540; --border-accent: #8B7355; --text: #E0D8D0; --text-secondary: #B0A89E;
+  --text-dim: #807870; --heading: #F0E8E0;
+  --accent: #C4A882; --accent-light: rgba(196,168,130,0.1); --accent-border: rgba(196,168,130,0.25);
+  --morandi-rose: #C9A9A0; --morandi-sage: #8EA088; --morandi-sand: #C4A882;
+  --morandi-blue: #8AA0B0; --morandi-mauve: #A090A0;
+  --green: #8EB892; --green-bg: rgba(142,184,146,0.12); --red: #D08878; --red-bg: rgba(208,136,120,0.12);
+  --yellow: #D4B070; --yellow-bg: rgba(212,176,112,0.12); --blue: #8EAEC0; --blue-bg: rgba(142,174,192,0.12);
+  --table-header-bg: #3B3734; --table-stripe: rgba(255,255,255,0.02); --table-hover: rgba(196,168,130,0.08);
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.2); --shadow-md: 0 4px 12px rgba(0,0,0,0.25);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.3);
+  --badge-buy-bg: rgba(142,184,146,0.18); --badge-buy-text: #8EB892;
+  --badge-sell-bg: rgba(208,136,120,0.18); --badge-sell-text: #D08878;
+  --badge-hold-bg: rgba(212,176,112,0.18); --badge-hold-text: #D4B070;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Noto Sans SC',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased;transition:background .4s,color .3s}
+.topbar{position:fixed;top:0;left:0;right:0;z-index:1000;background:var(--surface);border-bottom:1px solid var(--border);box-shadow:var(--shadow-sm);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:background .4s,border-color .3s}
+[data-theme="light"] .topbar{background:rgba(255,255,255,.9)}
+[data-theme="dark"] .topbar{background:rgba(51,48,45,.9)}
+.topbar-inner{max-width:1200px;margin:0 auto;padding:0 2rem;height:56px;display:flex;align-items:center;justify-content:space-between}
+.topbar-brand{display:flex;align-items:center;gap:10px;font-family:'Noto Serif SC',serif;font-size:1rem;font-weight:600;color:var(--heading);text-decoration:none}
+.topbar-brand .logo{width:32px;height:32px;border-radius:8px;background:linear-gradient(135deg,var(--morandi-sand),var(--morandi-rose));display:flex;align-items:center;justify-content:center;font-size:.9rem;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.2)}
+.topbar-actions{display:flex;align-items:center;gap:8px}
+.topbar-meta{font-size:.75rem;color:var(--text-dim);margin-right:12px}
+.theme-toggle{width:40px;height:40px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text-secondary);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.1rem;transition:all .25s}
+.theme-toggle:hover{background:var(--surface-hover);border-color:var(--accent);color:var(--accent)}
+.layout{max-width:1200px;margin:0 auto;padding:72px 2rem 4rem;display:flex;gap:2.5rem}
+.sidebar{width:var(--sidebar-width);flex-shrink:0;position:sticky;top:72px;height:calc(100vh - 88px);overflow-y:auto;padding:1rem 0}
+.sidebar::-webkit-scrollbar{width:3px}.sidebar::-webkit-scrollbar-track{background:transparent}.sidebar::-webkit-scrollbar-thumb{background:var(--border);border-radius:4px}
+.sidebar-nav{list-style:none}.sidebar-nav li{margin-bottom:2px}
+.sidebar-nav a{display:block;padding:6px 12px;font-size:.8rem;color:var(--text-secondary);text-decoration:none;border-radius:var(--radius-sm);border-left:2px solid transparent;transition:all .2s;line-height:1.5}
+.sidebar-nav a:hover{color:var(--accent);background:var(--accent-light)}
+.sidebar-nav a.active{color:var(--accent);border-left-color:var(--accent);background:var(--accent-light);font-weight:500}
+.sidebar-nav .nav-group{font-size:.68rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--text-dim);padding:16px 12px 6px}
+.content{flex:1;min-width:0;max-width:var(--content-width)}
+.hero{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2.5rem;margin-bottom:2rem;box-shadow:var(--shadow-md);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--morandi-sand),var(--morandi-rose),var(--morandi-sage),var(--morandi-blue))}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;font-size:.72rem;font-weight:500;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);background:var(--accent-light);border:1px solid var(--accent-border);border-radius:999px;padding:4px 14px;margin-bottom:1.25rem}
+.hero h1{font-family:'Noto Serif SC',serif;font-size:clamp(1.6rem,3.5vw,2.2rem);font-weight:700;color:var(--heading);line-height:1.3;margin-bottom:.5rem}
+.hero-subtitle{font-size:1rem;color:var(--text-secondary);margin-bottom:1.5rem}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;padding-top:1.5rem;border-top:1px solid var(--border)}
+.hero-stat{text-align:center}
+.hero-stat .label{font-size:.7rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.hero-stat .value{font-family:'JetBrains Mono',monospace;font-size:1.15rem;font-weight:600;color:var(--heading)}
+.hero-stat .change{font-size:.72rem;margin-top:2px}
+.change.up{color:var(--green)}.change.down{color:var(--red)}
+.verdict{background:linear-gradient(135deg,var(--surface),var(--bg-alt));border:1px solid var(--border-accent);border-radius:var(--radius-lg);padding:2rem;margin-bottom:2rem;box-shadow:var(--shadow-md);position:relative}
+.verdict::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--morandi-sand);border-radius:var(--radius-lg) var(--radius-lg) 0 0}
+.verdict-title{font-family:'Noto Serif SC',serif;font-size:1.15rem;font-weight:600;color:var(--accent);margin-bottom:1rem;display:flex;align-items:center;gap:8px}
+.verdict p{font-size:.92rem;line-height:1.8;color:var(--text)}.verdict strong{color:var(--heading)}
+.decision-summary{background:var(--surface);border:2px solid var(--morandi-sage);border-radius:var(--radius-lg);padding:1.5rem 2rem;margin-bottom:2rem;box-shadow:var(--shadow-md);display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1.25rem;align-items:center}
+.ds-item{text-align:center}
+.ds-item .ds-label{font-size:.68rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.ds-item .ds-value{font-family:'JetBrains Mono',monospace;font-size:1.1rem;font-weight:700;color:var(--heading)}
+.ds-item .ds-note{font-size:.7rem;color:var(--text-secondary);margin-top:2px}
+.ds-item .ds-value.rating-buy{color:var(--green)}.ds-item .ds-value.rating-hold{color:var(--yellow)}
+.module{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2rem;margin-bottom:1.5rem;box-shadow:var(--shadow-sm);transition:box-shadow .3s}
+.module:hover{box-shadow:var(--shadow-md)}
+.module-header{display:flex;align-items:center;gap:10px;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid var(--border)}
+.module-num{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;flex-shrink:0;font-family:'JetBrains Mono',monospace}
+.module-num.n1{background:rgba(201,169,160,.2);color:var(--morandi-rose)}
+.module-num.n2{background:rgba(163,176,160,.2);color:var(--morandi-sage)}
+.module-num.n3{background:rgba(196,168,130,.2);color:var(--morandi-sand)}
+.module-num.n4{background:rgba(158,176,188,.2);color:var(--morandi-blue)}
+.module-num.n5{background:rgba(176,160,176,.2);color:var(--morandi-mauve)}
+.module-num.n6{background:rgba(190,168,152,.2);color:var(--morandi-clay)}
+.module-num.n7{background:rgba(201,169,160,.2);color:var(--morandi-rose)}
+.module-num.n8{background:rgba(163,176,160,.2);color:var(--morandi-sage)}
+.module-num.n9{background:rgba(196,168,130,.2);color:var(--morandi-sand)}
+.module-num.n10{background:rgba(158,176,188,.2);color:var(--morandi-blue)}
+.module-num.n11{background:rgba(191,123,110,.15);color:var(--red)}
+.module-num.n12{background:rgba(196,168,130,.2);color:var(--morandi-sand)}
+.module h2{font-family:'Noto Serif SC',serif;font-size:1.2rem;font-weight:600;color:var(--heading)}
+.module h3{font-family:'Noto Serif SC',serif;font-size:1rem;font-weight:600;color:var(--heading);margin:1.5rem 0 .75rem}
+.module h3:first-of-type{margin-top:0}
+.module p,.module li{font-size:.88rem;line-height:1.8;color:var(--text)}
+.module ul,.module ol{padding-left:1.5rem;margin:.5rem 0}.module li{margin-bottom:.3rem}
+.module strong{color:var(--heading);font-weight:600}
+.table-wrapper{overflow-x:auto;margin:1rem 0;border-radius:var(--radius-sm);border:1px solid var(--border)}
+table{width:100%;border-collapse:collapse;font-size:.82rem;line-height:1.5}
+thead{background:var(--table-header-bg)}
+th{padding:10px 14px;font-weight:600;color:var(--heading);text-align:left;white-space:nowrap;border-bottom:2px solid var(--border);font-size:.78rem}
+td{padding:9px 14px;border-bottom:1px solid var(--border);color:var(--text);vertical-align:top}
+tr:nth-child(even){background:var(--table-stripe)}tr:hover{background:var(--table-hover)}
+td:first-child{font-weight:500;color:var(--heading)}
+.num{font-family:'JetBrains Mono',monospace;font-size:.8rem;text-align:right}th.num{text-align:right}
+.callout{padding:1rem 1.25rem;border-radius:var(--radius-sm);margin:1rem 0;font-size:.85rem;line-height:1.7;border-left:3px solid}
+.callout.info{background:var(--blue-bg);border-color:var(--blue)}
+.callout.success{background:var(--green-bg);border-color:var(--green)}
+.callout.warning{background:var(--yellow-bg);border-color:var(--yellow)}
+.callout.danger{background:var(--red-bg);border-color:var(--red)}
+.callout-title{font-weight:600;color:var(--heading);margin-bottom:4px}
+.badge{display:inline-flex;align-items:center;padding:3px 10px;border-radius:999px;font-size:.72rem;font-weight:600;letter-spacing:.02em}
+.badge.buy{background:var(--badge-buy-bg);color:var(--badge-buy-text)}
+.badge.sell{background:var(--badge-sell-bg);color:var(--badge-sell-text)}
+.badge.hold{background:var(--badge-hold-bg);color:var(--badge-hold-text)}
+.code-block{background:var(--bg-alt);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1rem 1.25rem;font-family:'JetBrains Mono',monospace;font-size:.8rem;line-height:1.7;overflow-x:auto;margin:1rem 0;color:var(--text)}
+.highlight-box{background:var(--accent-light);border:1px solid var(--accent-border);border-radius:var(--radius);padding:1.25rem;margin:1rem 0}
+.highlight-box .hl-label{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:600;margin-bottom:.5rem}
+.moat-item{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border)}
+.moat-item:last-child{border-bottom:none}
+.moat-label{flex:1;font-size:.85rem;font-weight:500;color:var(--heading)}
+.moat-rating{font-size:.72rem;font-weight:600;padding:2px 10px;border-radius:999px}
+.moat-rating.wide{background:var(--green-bg);color:var(--green)}
+.moat-rating.narrow{background:var(--yellow-bg);color:var(--yellow)}
+.moat-rating.none{background:var(--red-bg);color:var(--red)}
+.scorecard-grid{display:grid;grid-template-columns:1fr;gap:6px;margin:1rem 0}
+.score-row{display:flex;align-items:center;padding:8px 12px;border-radius:var(--radius-sm);background:var(--bg-alt);gap:12px}
+.score-row .criteria{flex:1;font-size:.82rem;color:var(--text)}
+.score-row .score{font-family:'JetBrains Mono',monospace;font-size:.82rem;font-weight:600;color:var(--accent);min-width:42px;text-align:center}
+.score-row .dots{display:flex;gap:4px}
+.score-row .dot{width:10px;height:10px;border-radius:50%;background:var(--border)}
+.score-row .dot.filled{background:var(--morandi-sand)}
+.grade-badge{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;font-family:'Noto Serif SC',serif;font-size:1.5rem;font-weight:700}
+.grade-badge.a{background:var(--green-bg);color:var(--green);border:2px solid var(--green)}
+.grade-badge.b{background:var(--blue-bg);color:var(--blue);border:2px solid var(--blue)}
+.grade-badge.c{background:var(--yellow-bg);color:var(--yellow);border:2px solid var(--yellow)}
+.decision-box{background:var(--surface);border:2px solid var(--yellow);border-radius:var(--radius-lg);padding:2rem;margin:1.5rem 0}
+.decision-header{display:flex;align-items:center;gap:16px;margin-bottom:1.5rem}
+.decision-rating{font-family:'Noto Serif SC',serif;font-size:1.2rem;font-weight:700;padding:8px 20px;border-radius:var(--radius);background:var(--yellow-bg);color:var(--yellow)}
+.decision-price{font-family:'JetBrains Mono',monospace}
+.decision-price .current{font-size:1.8rem;font-weight:700;color:var(--heading)}
+.decision-price .target{font-size:.82rem;color:var(--text-secondary)}
+.disclaimer{background:var(--bg-alt);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;margin-top:2rem;font-size:.78rem;color:var(--text-dim);line-height:1.7}
+.disclaimer strong{color:var(--text-secondary)}
+.page-footer{text-align:center;padding:2rem 0;margin-top:2rem;border-top:1px solid var(--border);font-size:.75rem;color:var(--text-dim)}
+.page-footer a{color:var(--accent);text-decoration:none}.page-footer a:hover{text-decoration:underline}
+.back-to-top{position:fixed;bottom:2rem;right:2rem;width:42px;height:42px;border-radius:50%;background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow-md);color:var(--text-secondary);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.1rem;opacity:0;transform:translateY(10px);transition:all .3s;z-index:100}
+.back-to-top.visible{opacity:1;transform:translateY(0)}
+.back-to-top:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media(max-width:960px){.sidebar{display:none}.layout{padding:72px 1.25rem 3rem}.hero,.module{padding:1.5rem}}
+@media(max-width:600px){.layout{padding:64px 1rem 2rem}.hero{padding:1.25rem}.hero-stats{grid-template-columns:repeat(2,1fr)}.module{padding:1.25rem}.topbar-meta{display:none}th,td{padding:7px 10px;font-size:.75rem}.decision-summary{grid-template-columns:repeat(2,1fr)}}
+@media print{.topbar,.sidebar,.theme-toggle,.back-to-top{display:none!important}.layout{padding:0}.module{break-inside:avoid;box-shadow:none;border:1px solid #ddd}}
+</style>
+</head>
+<body>
+
+<nav class="topbar"><div class="topbar-inner">
+  <a href="#" class="topbar-brand"><div class="logo">B</div><span>巴菲特神谕分析师</span></a>
+  <div class="topbar-actions">
+    <span class="topbar-meta">2026-04-16 | HKEX: 00992</span>
+    <button class="theme-toggle" id="themeToggle" title="切换主题" aria-label="Toggle theme"><span id="themeIcon">&#9790;</span></button>
+  </div>
+</div></nav>
+
+<div class="layout">
+
+<aside class="sidebar"><ul class="sidebar-nav" id="sidebarNav">
+  <li class="nav-group">概览</li>
+  <li><a href="#verdict">巴菲特裁决</a></li>
+  <li><a href="#summary">决策摘要</a></li>
+  <li><a href="#overview">公司概览</a></li>
+  <li class="nav-group">基本面</li>
+  <li><a href="#management">管理层评估</a></li>
+  <li><a href="#business">商业模式</a></li>
+  <li><a href="#moat">经济护城河</a></li>
+  <li><a href="#financials">财务分析</a></li>
+  <li><a href="#earningscall">电话会分析</a></li>
+  <li class="nav-group">估值与市场</li>
+  <li><a href="#valuation">多模型估值</a></li>
+  <li><a href="#competition">竞争分析</a></li>
+  <li><a href="#technical">技术面</a></li>
+  <li class="nav-group">风险与决策</li>
+  <li><a href="#catalysts">增长催化剂</a></li>
+  <li><a href="#risk">风险矩阵</a></li>
+  <li><a href="#scorecard">巴菲特计分卡</a></li>
+</ul></aside>
+
+<main class="content">
+
+<!-- Decision Summary (Module 12 core) -->
+<section class="decision-summary" id="summary">
+  <div class="ds-item"><div class="ds-label">巴菲特计分</div><div class="ds-value">19/36</div><div class="ds-note">C级 &middot; 一般</div></div>
+  <div class="ds-item"><div class="ds-label">投资评级</div><div class="ds-value rating-hold">持有</div><div class="ds-note">估值合理但生意品质不够</div></div>
+  <div class="ds-item"><div class="ds-label">12个月目标价</div><div class="ds-value">HK$14</div><div class="ds-note">SOTP估值中位数</div></div>
+  <div class="ds-item"><div class="ds-label">首仓买入价</div><div class="ds-value">HK$11</div><div class="ds-note">FV HK$14的80%</div></div>
+  <div class="ds-item"><div class="ds-label">股息率</div><div class="ds-value">1.8%</div><div class="ds-note">HK$0.18/股 年度</div></div>
+</section>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+  <div class="hero-badge">深度分析报告</div>
+  <h1>联想集团 00992 深度分析</h1>
+  <p class="hero-subtitle">融合巴菲特投资哲学与现代多维分析框架的机构级深度研究</p>
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="label">52周区间</div><div class="value">HK$8.5-14.5</div></div>
+    <div class="hero-stat"><div class="label">市值</div><div class="value">~HK$1,200亿</div></div>
+    <div class="hero-stat"><div class="label">营收(FY25)</div><div class="value">RMB 4,985亿</div><div class="change up">+21.5%</div></div>
+    <div class="hero-stat"><div class="label">PE (TTM)</div><div class="value">11.4x</div></div>
+    <div class="hero-stat"><div class="label">股息率</div><div class="value">1.8%</div></div>
+    <div class="hero-stat"><div class="label">评级</div><div class="value" style="color:var(--yellow)">持有</div></div>
+  </div>
+</section>
+
+<!-- Verdict -->
+<section class="verdict" id="verdict">
+  <div class="verdict-title">巴菲特的裁决</div>
+  <p><strong>"联想是全球最大的PC制造商——但巴菲特从不买PC公司，因为卖电脑本质上跟卖大米一样，没有定价权。"</strong> 4,985亿营收听起来很大，但16%的毛利率意味着这是一门"搬砖"生意——每赚100元，要先花84元买零件。更让巴菲特不安的是84%的资产负债率——这是一座建在沙子上的大厦。</p>
+  <p style="margin-top:.75rem">好的方面：<strong>SSG方案服务21%+利润率是真正的亮点</strong>，ISG服务器+63%增长搭上了AI顺风车。但这两块加起来只占收入33%，67%仍然是低利润率的PC硬件。巴菲特会说："好厨子坏食材——杨元庆是优秀的管理者，但PC硬件是一门糟糕的生意。"</p>
+</section>
+
+<!-- Module 1 -->
+<section class="module" id="overview">
+  <div class="module-header"><div class="module-num n1">01</div><h2>公司概览与背景</h2></div>
+  <div class="table-wrapper"><table><tbody>
+    <tr><td>代码 / 交易所</td><td>00992 / HKEX</td></tr>
+    <tr><td>市值</td><td class="num">~HK$1,200亿</td></tr>
+    <tr><td>行业</td><td>PC / 服务器 / IT服务</td></tr>
+    <tr><td>成立时间</td><td>1984年</td></tr>
+    <tr><td>总部</td><td>北京 + 美国莫里斯维尔（双总部）</td></tr>
+    <tr><td>员工</td><td class="num">~77,000人</td></tr>
+    <tr><td>总股本</td><td class="num">~123.4亿股</td></tr>
+    <tr><td>52周价格区间</td><td class="num">HK$8.5 — HK$14.5</td></tr>
+  </tbody></table></div>
+
+  <h3>发展历程</h3>
+  <ul>
+    <li><strong>1984年</strong> — 柳传志创立联想</li>
+    <li><strong>2004年</strong> — 收购IBM PC业务（ThinkPad），成为全球玩家</li>
+    <li><strong>2014年</strong> — 收购IBM x86服务器业务 + 摩托罗拉手机</li>
+    <li><strong>2018年</strong> — 杨元庆推动"智能转型"</li>
+    <li><strong>2022年</strong> — 试图A股科创板上市被叫停</li>
+    <li><strong>2023/24年</strong> — AI PC概念启动</li>
+    <li><strong>FY2024/25</strong> — 营收RMB 4,985亿（+21.5%），ISG服务器+63%，AI相关收入占比30%</li>
+  </ul>
+
+  <h3>股权结构</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>股东</th><th class="num">持股比例</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>联想控股</td><td class="num">~24%</td><td>背后是中科院系</td></tr>
+      <tr><td>杨元庆（个人）</td><td class="num">~8-12%</td><td>多次增减持</td></tr>
+      <tr><td>机构投资者</td><td class="num">~40%+</td><td>全球配置</td></tr>
+    </tbody>
+  </table></div>
+  <p>没有超级投票权。联想控股背后是中科院系，国资背景在某些市场是减分。杨元庆持股8-12%但多次减持——信号矛盾。</p>
+</section>
+
+<!-- Module 2 -->
+<section class="module" id="management">
+  <div class="module-header"><div class="module-num n2">02</div><h2>管理层评估</h2></div>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>姓名</th><th>职位</th><th>背景</th></tr></thead>
+    <tbody>
+      <tr><td>杨元庆</td><td>董事长兼CEO</td><td>CEO任期：2004-2009, 2011至今。联想老将，薪酬~RMB 1.6亿/年（超高）</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>巴菲特测试：他是主人翁型经理人吗？</h3>
+  <p>杨元庆是一位能力出众的管理者——他成功将联想从一个中国品牌变成全球第一的PC制造商。IBM PC收购证明了他的战略眼光。但手机（摩托罗拉）收购至今未能证明价值。更关键的是，<strong>他的持股行为令人不安：8-12%的持股量不低，但多次减持（第10次减持），这在巴菲特眼中是负面信号</strong>——CEO在不断卖自家股票，你为什么要买？</p>
+
+  <div class="table-wrapper" style="margin-top:1rem"><table>
+    <thead><tr><th>维度</th><th>评估</th><th class="num">评分</th></tr></thead>
+    <tbody>
+      <tr><td>资本配置能力</td><td>IBM PC收购证明了战略眼光，但摩托罗拉手机收购失败。整体合格但不突出。</td><td class="num">B</td></tr>
+      <tr><td>坦诚程度</td><td>标准港股披露水平，不算特别透明也不遮掩。</td><td class="num">B</td></tr>
+      <tr><td>利益绑定</td><td>持股8-12%但多次减持——第10次减持，信号矛盾。</td><td class="num">C+</td></tr>
+      <tr><td>历史记录</td><td>成功把联想从中国品牌变为全球第一PC，但PC利润率始终没有质的飞跃。</td><td class="num">B</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- Module 3 -->
+<section class="module" id="business">
+  <div class="module-header"><div class="module-num n3">03</div><h2>商业模式深度解析</h2></div>
+
+  <div class="callout info"><div class="callout-title">巴菲特的"一句话测试"</div>
+    联想买零件、组装电脑和服务器、卖给全球企业和消费者。
+  </div>
+
+  <h3>收入拆分 (FY2024/25)</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>业务板块</th><th class="num">收入</th><th class="num">占比</th><th class="num">增速</th><th class="num">运营利润率</th></tr></thead>
+    <tbody>
+      <tr><td>IDG 智能设备</td><td class="num">RMB 3,647亿</td><td class="num">73.2%</td><td class="num">+13%</td><td class="num">7.2%</td></tr>
+      <tr><td>ISG 基础设施</td><td class="num">RMB 1,048亿</td><td class="num">21.0%</td><td class="num">+63%</td><td class="num">下半年刚扭亏</td></tr>
+      <tr><td>SSG 方案服务</td><td class="num">RMB 610亿</td><td class="num">12.2%</td><td class="num">+13%</td><td class="num">21%+</td></tr>
+    </tbody>
+  </table></div>
+  <p style="font-size:.82rem;color:var(--text-secondary)">注：三者有交叉收入，合计>100%。SSG是皇冠明珠（21%利润率），ISG搭上AI顺风车（+63%），但IDG（73%收入，7.2%利润率）仍然是绝对主体。</p>
+
+  <h3>全球收入地域拆分</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>地区</th><th class="num">收入占比</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>美洲</td><td class="num">~30%</td><td>北美+拉丁美洲</td></tr>
+      <tr><td>EMEA</td><td class="num">~27%</td><td>欧洲+中东+非洲</td></tr>
+      <tr><td>中国</td><td class="num">~26%</td><td>本土大本营</td></tr>
+      <tr><td>亚太</td><td class="num">~17%</td><td>日本+东南亚+澳洲</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout warning"><div class="callout-title">全球化是双刃剑</div>
+    全球化程度极高——75%收入在中国境外。但这意味着关税风险巨大——中美关系恶化直接冲击联想在北美30%的收入。
+  </div>
+
+  <h3>关键经济指标</h3>
+  <ul>
+    <li><strong>16%毛利率</strong>——典型硬件组装利润率，和卖大米差不多</li>
+    <li><strong>2%净利率</strong>——极薄，收入微幅下滑就可能亏损</li>
+    <li><strong>负现金周期</strong>——先收钱后付供应商（和京东类似），这是好事</li>
+    <li><strong>84%资产负债率</strong>——极高杠杆，巴菲特绝对不会碰</li>
+  </ul>
+</section>
+
+<!-- Module 4 -->
+<section class="module" id="moat">
+  <div class="module-header"><div class="module-num n4">04</div><h2>经济护城河分析</h2></div>
+
+  <div class="moat-item"><span class="moat-label">网络效应</span><span class="moat-rating none">无</span></div>
+  <p style="font-size:.85rem;margin:.5rem 0 1rem;color:var(--text-secondary)">PC/服务器没有网络效应——你用联想电脑不会因为同事也用联想而获得更好体验。</p>
+
+  <div class="moat-item"><span class="moat-label">转换成本</span><span class="moat-rating narrow">窄</span></div>
+  <p style="font-size:.85rem;margin:.5rem 0 1rem;color:var(--text-secondary)">企业级ThinkPad/ThinkSystem有一定品牌和IT生态锁定，但替换成本不高。企业更换PC供应商的成本远低于更换ERP系统。</p>
+
+  <div class="moat-item"><span class="moat-label">成本优势</span><span class="moat-rating narrow">窄</span></div>
+  <p style="font-size:.85rem;margin:.5rem 0 1rem;color:var(--text-secondary)">全球最大PC出货量带来规模效应，但Dell/HP有类似规模。规模优势被竞争对手的同等规模抵消。</p>
+
+  <div class="moat-item"><span class="moat-label">无形资产</span><span class="moat-rating narrow">窄</span></div>
+  <p style="font-size:.85rem;margin:.5rem 0 1rem;color:var(--text-secondary)">ThinkPad品牌在企业市场有认知度，但不是消费品牌力。没有人会为ThinkPad支付显著溢价——它是"可靠"但不是"必须"。</p>
+
+  <div class="moat-item"><span class="moat-label">有效规模</span><span class="moat-rating none">无</span></div>
+  <p style="font-size:.85rem;margin:.5rem 0 1rem;color:var(--text-secondary)">PC/服务器市场足够大，容纳Dell/HP/联想+多家ODM。市场没有"只够一家赚钱"的特征。</p>
+
+  <div class="highlight-box" style="margin-top:1.5rem">
+    <div class="hl-label">护城河总评</div>
+    <p style="font-size:.88rem"><strong>窄护城河，趋势：稳定。</strong> 联想的护城河来自规模+品牌+全球分销网络，但PC是典型的低护城河行业。SSG（21%利润率）的服务能力可能随时间加宽护城河——但目前占比太小（12%）。如果SSG能占到收入30%+，护城河评级可能升级。</p>
+  </div>
+</section>
+
+<!-- Module 5 -->
+<section class="module" id="financials">
+  <div class="module-header"><div class="module-num n5">05</div><h2>财务深度分析</h2></div>
+
+  <h3>FY2024/25 年度核心指标</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>指标</th><th class="num">数值</th><th>评估</th></tr></thead>
+    <tbody>
+      <tr><td>营业收入</td><td class="num">RMB 4,985亿（+21.5%）</td><td style="color:var(--green)">强劲增长</td></tr>
+      <tr><td>毛利率</td><td class="num">~16%</td><td style="color:var(--yellow)">稳定但偏低</td></tr>
+      <tr><td>Non-GAAP 净利润</td><td class="num">RMB 104亿（+36%）</td><td style="color:var(--green)">利润增速快于收入</td></tr>
+      <tr><td>净利率</td><td class="num">~2%</td><td style="color:var(--red)">极薄</td></tr>
+      <tr><td>ROE</td><td class="num">~25%</td><td style="color:var(--yellow)">好看但靠杠杆驱动</td></tr>
+      <tr><td>研发投入</td><td class="num">RMB 166亿（+13%）</td><td style="color:var(--green)">持续投入</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>资产负债表健康度（关键红灯）</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>指标</th><th class="num">数值</th><th>评估</th></tr></thead>
+    <tbody>
+      <tr><td>资产负债率</td><td class="num">84.3%</td><td style="color:var(--red)">巴菲特绝对不会碰</td></tr>
+      <tr><td>总负债</td><td class="num">>RMB 4,000亿</td><td style="color:var(--red)">规模巨大</td></tr>
+      <tr><td>净债务</td><td class="num">~RMB 800-1,000亿</td><td style="color:var(--red)">沉重</td></tr>
+      <tr><td>流动比率</td><td class="num">~0.9x</td><td style="color:var(--red)">低于1——短期偿债紧张</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>DuPont分解</h3>
+  <div class="code-block">
+ROE 25% = 净利率 2% × 资产周转率 1.5x × 权益乘数 8.3x
+
+解读：25%的ROE看起来不错，但完全靠8.3倍的杠杆驱动。
+净利率只有2%，资产周转尚可，但如果杠杆出问题ROE将暴跌。
+这是"纸面繁荣"——不是真正的高质量ROE。
+  </div>
+
+  <h3>所有者盈余计算（FY25）</h3>
+  <div class="code-block">
+所有者盈余 = Non-GAAP 净利润 RMB 104亿
+  + 折旧与摊销 ~RMB 60亿
+  + 股权激励费用 ~RMB 10亿
+  - 资本开支 ~RMB -40亿
+  ≈ RMB 134亿 ≈ HK$147亿
+
+OE / 市值 = HK$147亿 / HK$1,200亿 = 12.3%
+面值不错，但高杠杆情况下需要打折
+  </div>
+
+  <div class="callout danger">
+    <div class="callout-title">84%资产负债率是整份报告最大的红灯</div>
+    在一个16%毛利率的行业中，只需要收入下滑10%或毛利率压缩2%，就可能导致利润归零甚至亏损。巴菲特说过<strong>"只有退潮时才知道谁在裸泳"</strong>——联想的杠杆在牛市中放大回报，在熊市中放大风险。流动比率低于1意味着短期债务超过短期资产——这是一个需要持续融资能力的公司。
+  </div>
+</section>
+
+<!-- Module 6 -->
+<section class="module" id="earningscall">
+  <div class="module-header"><div class="module-num n6">06</div><h2>电话会 / 年报要点</h2></div>
+
+  <h3>FY2024/25 核心要点</h3>
+  <ul>
+    <li><strong>AI相关业务占比30%（+13ppt）</strong>——管理层把一切都贴上AI标签，需要甄别真正的AI收入</li>
+    <li><strong>ISG下半年扭亏</strong>——但利润率仍极薄，依赖GPU供应分配</li>
+    <li><strong>SSG保持21%+利润率</strong>——唯一让巴菲特心动的业务</li>
+    <li><strong>FY2025/26目标</strong>：所有业务双位数增长，ISG和MBG 20%+</li>
+    <li><strong>关税提及</strong>：管理层表示"通过供应链灵活性应对"——实际影响尚未显现</li>
+  </ul>
+
+  <h3>管理层指引可信度</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>领域</th><th>承诺</th><th>兑现状态</th></tr></thead>
+    <tbody>
+      <tr><td>ISG扭亏</td><td>FY25下半年扭亏为盈</td><td style="color:var(--green)">兑现</td></tr>
+      <tr><td>SSG利润率</td><td>维持20%+运营利润率</td><td style="color:var(--green)">兑现——实际21%+</td></tr>
+      <tr><td>AI转型</td><td>AI相关收入占比30%</td><td style="color:var(--yellow)">数字达标但定义模糊</td></tr>
+      <tr><td>关税应对</td><td>"供应链灵活性"</td><td>待验证——2026年关键测试</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="callout warning"><div class="callout-title">分析师关注焦点</div>
+    (1) ISG利润率能否持续——GPU供应分配是否稳定；(2) 关税对75%海外收入的实际冲击；(3) SSG能否从12%占比提升到20%+；(4) 杨元庆是否继续减持。
+  </div>
+</section>
+
+<!-- Module 7 -->
+<section class="module" id="valuation">
+  <div class="module-header"><div class="module-num n7">07</div><h2>多模型估值</h2></div>
+
+  <h3>1. SOTP估值（核心方法）</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>板块</th><th class="num">运营利润</th><th class="num">倍数</th><th class="num">价值</th></tr></thead>
+    <tbody>
+      <tr><td>SSG 方案服务</td><td class="num">RMB 128亿</td><td class="num">10x</td><td class="num">HK$1,400亿</td></tr>
+      <tr><td>IDG 智能设备</td><td class="num">RMB 263亿</td><td class="num">5x（商品硬件）</td><td class="num">HK$1,440亿</td></tr>
+      <tr><td>ISG 基础设施</td><td class="num">~RMB 30亿</td><td class="num">5x</td><td class="num">HK$165亿</td></tr>
+      <tr><td><strong>Total EV</strong></td><td class="num"></td><td class="num"></td><td class="num"><strong>HK$3,005亿</strong></td></tr>
+      <tr><td>减：净债务</td><td class="num"></td><td class="num"></td><td class="num">-HK$1,100亿</td></tr>
+      <tr><td><strong>权益价值</strong></td><td class="num"></td><td class="num"></td><td class="num"><strong>HK$1,905亿</strong></td></tr>
+      <tr><td><strong>每股价值</strong></td><td class="num"></td><td class="num">123.4亿股</td><td class="num"><strong>HK$15.4</strong></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>2. DCF估值（三种情景）</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>假设</th><th class="num">悲观</th><th class="num">基准</th><th class="num">乐观</th></tr></thead>
+    <tbody>
+      <tr><td>情景描述</td><td>关税冲击+PC下行</td><td>稳定增长</td><td>ISG/SSG超预期</td></tr>
+      <tr><td>Owner's Earnings</td><td class="num">RMB 80亿</td><td class="num">RMB 134亿</td><td class="num">RMB 180亿</td></tr>
+      <tr><td>倍数</td><td class="num">8x</td><td class="num">10x</td><td class="num">12x</td></tr>
+      <tr><td>EV</td><td class="num">HK$700亿</td><td class="num">HK$1,470亿</td><td class="num">HK$2,370亿</td></tr>
+      <tr><td>减债务后每股</td><td class="num"><strong>HK$10</strong></td><td class="num"><strong>HK$14</strong></td><td class="num"><strong>HK$20</strong></td></tr>
+      <tr><td>概率权重</td><td class="num">35%</td><td class="num">45%</td><td class="num">20%</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>概率加权公允价值：~HK$14</strong></p>
+
+  <h3>3. 同行比较</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>公司</th><th class="num">PE</th><th class="num">说明</th></tr></thead>
+    <tbody>
+      <tr><td>Dell</td><td class="num">10x</td><td>美国PC+服务器龙头</td></tr>
+      <tr><td>HP Inc.</td><td class="num">11x</td><td>PC+打印机</td></tr>
+      <tr><td>联想</td><td class="num">11x</td><td>定价合理</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>4. OE收益率</h3>
+  <p>12.3%（面值不错但需杠杆折扣）。高杠杆情况下，实际风险调整后收益率可能只有8-9%。</p>
+
+  <h3>5. DDM（股利折现模型）</h3>
+  <p>HK$0.18/股 &divide; (9%-2%) = <strong>HK$2.6</strong>（仅参考，分红率太低，DDM不适用于低分红高杠杆公司）。</p>
+
+  <h3>6. 反向DCF</h3>
+  <p>当前HK$10.4隐含市场给联想~10x前瞻PE，对一个16%毛利+84%杠杆的硬件公司来说<strong>定价合理</strong>——没有明显低估，也没有明显高估。</p>
+
+  <h3>估值汇总</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>方法</th><th class="num">估值</th><th>适用性</th></tr></thead>
+    <tbody>
+      <tr><td>SOTP</td><td class="num">HK$15.4</td><td><span class="badge hold">核心方法</span></td></tr>
+      <tr><td>DCF（概率加权）</td><td class="num">HK$14</td><td><span class="badge hold">核心方法</span></td></tr>
+      <tr><td>同行比较</td><td class="num">定价合理</td><td><span class="badge hold">参考</span></td></tr>
+      <tr><td>OE收益率</td><td class="num">12.3%（需折扣）</td><td><span class="badge hold">参考</span></td></tr>
+      <tr><td>DDM</td><td class="num">HK$2.6（不适用）</td><td><span class="badge sell">仅参考</span></td></tr>
+      <tr><td>反向DCF</td><td class="num">~10x PE 合理</td><td><span class="badge hold">参考</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="highlight-box">
+    <div class="hl-label">综合合理价值</div>
+    <p style="font-size:.92rem"><strong>HK$10 - HK$20，中位数HK$14。</strong> 联想不贵也不便宜——11x PE对一个全球第一PC厂商是合理定价。SSG（21%利润率）和ISG（+63%增长）是真正有价值的资产，但被IDG（7.2%利润率）和84%杠杆拖累。如果你能把SSG单独买下来，巴菲特可能会感兴趣——但打包整个联想，他不会。</p>
+  </div>
+</section>
+
+<!-- Module 8 -->
+<section class="module" id="competition">
+  <div class="module-header"><div class="module-num n8">08</div><h2>竞争与行业分析</h2></div>
+
+  <h3>竞争格局</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>公司</th><th>PC市场</th><th>服务器/AI</th><th>特点</th></tr></thead>
+    <tbody>
+      <tr><td>联想</td><td>PC #1（24%份额）</td><td>服务器#4（11%AI份额）</td><td>全球化最彻底</td></tr>
+      <tr><td>Dell</td><td>PC #2（16%）</td><td>服务器#1（20%AI份额）</td><td>美国主场优势</td></tr>
+      <tr><td>HP Inc.</td><td>PC #3（14%）</td><td>打印机垄断</td><td>北美+欧洲</td></tr>
+      <tr><td>HPE</td><td>—</td><td>服务器#2（15%）</td><td>混合云强，纯企业</td></tr>
+      <tr><td>Supermicro</td><td>—</td><td>AI服务器新贵</td><td>增长最快</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>波特五力</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>力量</th><th class="num">强度</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>供应商议价力（Intel/AMD/NVIDIA）</td><td class="num" style="color:var(--red)">极高</td><td>联想完全依赖芯片供应，NVIDIA尤其强势</td></tr>
+      <tr><td>买方议价力</td><td class="num" style="color:var(--red)">高</td><td>企业客户可以选择任何品牌，价格透明</td></tr>
+      <tr><td>替代品威胁</td><td class="num" style="color:var(--yellow)">中</td><td>云计算替代本地服务器，但AI推动边缘计算</td></tr>
+      <tr><td>新进入者威胁</td><td class="num" style="color:var(--green)">低/中</td><td>PC壁垒低，但AI服务器有ODM新进入者</td></tr>
+      <tr><td>行业竞争</td><td class="num" style="color:var(--red)">极高</td><td>价格战常态化，利润率被压缩到极致</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- Module 9 -->
+<section class="module" id="technical">
+  <div class="module-header"><div class="module-num n9">09</div><h2>技术面与K线分析</h2></div>
+  <div class="callout info"><div class="callout-title">巴菲特声明</div>巴菲特本人不使用技术分析。本节作为完整性补充，供交易型投资者参考。</div>
+
+  <h3>趋势分析</h3>
+  <ul>
+    <li><strong>52周区间</strong>：HK$8.5 - HK$14.5，目前在中间偏低位置</li>
+    <li><strong>中期趋势</strong>：从2024年底AI概念高点回落，进入区间震荡</li>
+    <li><strong>关键观察</strong>：HK$10附近有较强支撑，HK$13-14区间有密集成交阻力</li>
+  </ul>
+
+  <h3>关键支撑与阻力位</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>类型</th><th class="num">价位</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>强支撑</td><td class="num">HK$8.5</td><td>52周低点</td></tr>
+      <tr><td>支撑</td><td class="num">HK$10.0</td><td>整数关口+心理支撑</td></tr>
+      <tr><td>阻力</td><td class="num">HK$13.0</td><td>前期密集成交区</td></tr>
+      <tr><td>强阻力</td><td class="num">HK$14.5</td><td>52周高点</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- Module 10 -->
+<section class="module" id="catalysts">
+  <div class="module-header"><div class="module-num n10">10</div><h2>增长催化剂与前景展望</h2></div>
+
+  <h3>短期催化剂（6个月内）</h3>
+  <ul>
+    <li><strong>FY25/26 Q1财报（2026年8月）</strong>：验证ISG利润率是否可持续，以及关税对全球收入的实际影响</li>
+    <li><strong>AI PC出货量</strong>：市场对AI PC换机周期的预期能否兑现</li>
+    <li><strong>ISG利润率</strong>：下半年刚扭亏，Q1能否维持正利润是关键</li>
+  </ul>
+
+  <h3>中长期增长引擎（3-5年）</h3>
+  <ul>
+    <li><strong>SSG服务收入持续扩大</strong>：如果能从12%占比提升到20%+，将显著改善集团利润率</li>
+    <li><strong>AI基础设施投资周期</strong>：全球AI投资5-10年的大周期，ISG有望持续受益</li>
+    <li><strong>企业级转型</strong>：从"卖硬件"向"卖解决方案"转型——但这条路每个硬件公司都在走</li>
+  </ul>
+</section>
+
+<!-- Module 11 -->
+<section class="module" id="risk">
+  <div class="module-header"><div class="module-num n11">11</div><h2>风险矩阵</h2></div>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>风险类型</th><th class="num">评分</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>关税/地缘</td><td class="num" style="color:var(--red)">5/5</td><td><strong>最大风险！</strong> 75%收入在海外，中美关系恶化直接冲击。中国国企背景在北美/欧洲市场可能成为负面标签。</td></tr>
+      <tr><td>杠杆风险</td><td class="num" style="color:var(--red)">5/5</td><td>84%资产负债率，一个坏季度可能触发信用评级下调。流动比率<1意味着依赖持续融资。</td></tr>
+      <tr><td>竞争风险</td><td class="num" style="color:var(--red)">4/5</td><td>PC是价格战行业，AI服务器竞争加剧（Dell/HPE/Supermicro）。</td></tr>
+      <tr><td>经营风险</td><td class="num" style="color:var(--yellow)">3/5</td><td>16%毛利率意味着收入微幅下滑就可能亏损。ISG刚扭亏，稳定性未经验证。</td></tr>
+      <tr><td>监管风险</td><td class="num" style="color:var(--green)">2/5</td><td>中国国企背景在某些市场是减分，但目前无直接监管威胁。</td></tr>
+      <tr><td>估值风险</td><td class="num" style="color:var(--green)">2/5</td><td>11x PE不算贵，下行空间有限但也没有显著安全边际。</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="callout danger" style="margin-top:1.5rem">
+    <div class="callout-title">黑天鹅情景</div>
+    <strong>情景1：美国对中国IT设备实施全面禁令（类华为）。</strong>联想在北美/欧洲业务可能遭受毁灭性打击——30%的美洲收入和27%的EMEA收入面临归零风险。概率：10-15%。<br><br>
+    <strong>情景2：利率上升+PC市场萎缩。</strong>84%杠杆变成致命陷阱——借贷成本上升+收入下滑的双重夹击可能导致现金流断裂。概率：15%。
+  </div>
+</section>
+
+<!-- Module 12 -->
+<section class="module" id="scorecard">
+  <div class="module-header"><div class="module-num n12">12</div><h2>巴菲特计分卡与投资决策</h2></div>
+
+  <h3>巴菲特计分卡（满分36分）</h3>
+  <div class="scorecard-grid">
+    <div class="score-row"><span class="criteria">业务是否易于理解</span><div class="dots"><span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span></div><span class="score">3/3</span></div>
+    <div class="score-row"><span class="criteria">经营历史是否一致</span><div class="dots"><span class="dot filled"></span><span class="dot filled"></span><span class="dot"></span></div><span class="score">2/3</span></div>
+    <div class="score-row"><span class="criteria">长期前景是否良好</span><div class="dots"><span class="dot filled"></span><span class="dot filled"></span><span class="dot"></span></div><span class="score">2/3</span></div>
+    <div class="score-row"><span class="criteria">管理层坦诚与理性</span><div class="dots"><span class="dot filled"></span><span class="dot filled"></span><span class="dot"></span></div><span class="score">2/3</span></div>
+    <div class="score-row"><span class="criteria">主人翁经营心态</span><div class="dots"><span class="dot filled"></span><span class="dot"></span><span class="dot"></span></div><span class="score">1/3</span></div>
+    <div class="score-row"><span class="criteria">高ROE低负债</span><div class="dots"><span class="dot filled"></span><span class="dot"></span><span class="dot"></span></div><span class="score">1/3</span></div>
+    <div class="score-row"><span class="criteria">强劲自由现金流</span><div class="dots"><span class="dot filled"></span><span class="dot filled"></span><span class="dot"></span></div><span class="score">2/3</span></div>
+    <div class="score-row"><span class="criteria">宽广经济护城河</span><div class="dots"><span class="dot filled"></span><span class="dot"></span><span class="dot"></span></div><span class="score">1/3</span></div>
+    <div class="score-row"><span class="criteria">保守会计处理</span><div class="dots"><span class="dot filled"></span><span class="dot filled"></span><span class="dot"></span></div><span class="score">2/3</span></div>
+    <div class="score-row"><span class="criteria">存在安全边际</span><div class="dots"><span class="dot filled"></span><span class="dot"></span><span class="dot"></span></div><span class="score">1/3</span></div>
+    <div class="score-row"><span class="criteria">定价能力（抗通胀）</span><div class="dots"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div><span class="score">0/3</span></div>
+    <div class="score-row"><span class="criteria">低资本再投入需求</span><div class="dots"><span class="dot filled"></span><span class="dot filled"></span><span class="dot"></span></div><span class="score">2/3</span></div>
+  </div>
+
+  <div style="display:flex;align-items:center;gap:16px;margin:1.5rem 0">
+    <div class="grade-badge c">C</div>
+    <div>
+      <div style="font-family:'Noto Serif SC',serif;font-size:1.1rem;font-weight:600;color:var(--heading)">总分：19/36 — 一般</div>
+      <div style="font-size:.82rem;color:var(--text-secondary)">C级 (18-23分)：最大扣分项：定价能力0/3 + 杠杆（ROE靠8.3x杠杆驱动）+ 窄护城河 + CEO多次减持</div>
+    </div>
+  </div>
+
+  <h3>投资决策</h3>
+  <div class="decision-box">
+    <div class="decision-header">
+      <div class="decision-rating">持有</div>
+      <div class="decision-price"><div class="current">HK$10.4</div><div class="target">12个月目标价：HK$14（SOTP中位数）</div></div>
+    </div>
+
+    <h3>12个月目标价</h3>
+    <div class="table-wrapper"><table>
+      <thead><tr><th>情景</th><th class="num">目标价</th><th class="num">概率</th><th>触发条件</th></tr></thead>
+      <tbody>
+        <tr><td>乐观</td><td class="num">HK$20</td><td class="num">20%</td><td>ISG/SSG超预期 + 关税缓和 + AI投资加速</td></tr>
+        <tr><td>基准</td><td class="num">HK$14</td><td class="num">45%</td><td>稳定增长 + ISG利润率改善 + SSG占比提升</td></tr>
+        <tr><td>悲观</td><td class="num">HK$10</td><td class="num">35%</td><td>关税冲击 + PC下行 + 杠杆压力</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>建仓策略（无止损）</h3>
+    <div class="table-wrapper"><table>
+      <thead><tr><th>仓位</th><th class="num">价位</th><th class="num">比例</th><th>逻辑</th></tr></thead>
+      <tbody>
+        <tr><td>首仓</td><td class="num">HK$11</td><td class="num">40%</td><td>FV HK$14的80%</td></tr>
+        <tr><td>二仓</td><td class="num">HK$9.5</td><td class="num">35%</td><td>接近悲观情景价值</td></tr>
+        <tr><td>三仓</td><td class="num">HK$8</td><td class="num">25%</td><td>深度折价——接近52周低点</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>止盈策略</h3>
+    <ul>
+      <li><strong>HK$14</strong>（减仓30%）——达到基准公允价值</li>
+      <li><strong>HK$17</strong>（减仓30%）——超越基准进入乐观区间</li>
+      <li><strong>HK$20</strong>（清仓）——触及乐观情景上限</li>
+    </ul>
+
+    <h3>仓位建议</h3>
+    <ul>
+      <li><strong>建议仓位</strong>：投资组合的0-3%（不适合重仓——84%杠杆+地缘风险需要严格限制仓位）</li>
+      <li><strong>持有周期</strong>：中期波段</li>
+    </ul>
+  </div>
+
+  <h3>关键监控指标</h3>
+  <ul>
+    <li><strong>ISG利润率趋势</strong>——下半年刚扭亏，需要连续2-3个季度验证</li>
+    <li><strong>SSG收入占比</strong>——需向20%+迈进，这是利润率改善的关键</li>
+    <li><strong>资产负债率</strong>——需从84%下降，任何上升都是危险信号</li>
+    <li><strong>关税政策变化</strong>——75%海外收入意味着关税是生死攸关的变量</li>
+    <li><strong>杨元庆增/减持行为</strong>——CEO买入=看好，继续减持=更大的负面信号</li>
+  </ul>
+
+  <h3>事件时间表</h3>
+  <div class="table-wrapper"><table>
+    <thead><tr><th>日期</th><th>事件</th><th>重要性</th></tr></thead>
+    <tbody>
+      <tr><td>2026-08</td><td>FY25/26 Q1财报</td><td><span class="badge sell">高</span></td></tr>
+      <tr><td>2026-11</td><td>半年报</td><td><span class="badge sell">高</span></td></tr>
+      <tr><td>2026全年</td><td>关税/地缘政策变化</td><td><span class="badge sell">极高</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="callout success"><div class="callout-title">下一个催化剂</div>
+    <strong>2026年8月的Q1财报</strong>是最近的关键时间点。需要验证：(1) ISG利润率是否可持续；(2) 关税对全球收入的实际影响；(3) SSG增长和占比提升进展。这是重新审视本分析的时间点。
+  </div>
+</section>
+
+<div class="disclaimer">
+  <strong>免责声明：</strong>本分析仅供教育和研究用途，不构成投资建议。"巴菲特"视角是一个受沃伦·巴菲特公开表述的投资原则启发的分析框架——它并不代表沃伦·巴菲特本人对任何具体公司的观点。所有投资都有风险，请在做出投资决策前咨询合格的财务顾问。
+</div>
+
+<footer class="page-footer">
+  <p>Generated by <strong>巴菲特神谕分析师</strong> &middot; <a href="https://github.com/JaceXie" target="_blank" rel="noopener">@JaceXie</a></p>
+  <p style="margin-top:4px">分析日期：2026-04-16 &middot; 数据来源：HKEX, 联想集团IR, Bloomberg</p>
+</footer>
+
+</main>
+</div>
+
+<button class="back-to-top" id="backToTop" title="回到顶部" aria-label="Back to top">&#8593;</button>
+
+<script>
+(function(){
+  var html=document.documentElement,toggle=document.getElementById('themeToggle'),icon=document.getElementById('themeIcon');
+  var saved=localStorage.getItem('lenovo-theme');
+  if(saved)html.setAttribute('data-theme',saved);
+  else if(window.matchMedia('(prefers-color-scheme:dark)').matches)html.setAttribute('data-theme','dark');
+  function updateIcon(){icon.innerHTML=html.getAttribute('data-theme')==='dark'?'&#9788;':'&#9790;'}
+  updateIcon();
+  toggle.addEventListener('click',function(){var n=html.getAttribute('data-theme')==='dark'?'light':'dark';html.setAttribute('data-theme',n);localStorage.setItem('lenovo-theme',n);updateIcon()});
+  var sections=document.querySelectorAll('.module,.verdict,.hero,.decision-summary');
+  var navLinks=document.querySelectorAll('.sidebar-nav a');
+  function updateActive(){var c='';sections.forEach(function(s){if(window.scrollY>=s.offsetTop-100)c=s.id});navLinks.forEach(function(l){l.classList.remove('active');if(l.getAttribute('href')==='#'+c)l.classList.add('active')})}
+  window.addEventListener('scroll',updateActive,{passive:true});updateActive();
+  var btn=document.getElementById('backToTop');
+  window.addEventListener('scroll',function(){btn.classList.toggle('visible',window.scrollY>400)},{passive:true});
+  btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+  navLinks.forEach(function(l){l.addEventListener('click',function(e){e.preventDefault();var t=document.querySelector(this.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})})});
+})();
+</script>
+</body>
+</html>
